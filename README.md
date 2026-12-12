@@ -67,6 +67,8 @@ The tests regenerate the results and compare them with the committed files.
 - The simulated patient answers truthfully from the same accepted sets that score the outcome, which favors asking first.
 - The source code of PD-TIPS.AI and its care-tip database are not included. You can recompute every statistic here, but
   you cannot generate new chats or repeat the rule-based simulations, whose stored counts are in `data/tables/`.
+- The chats contain care tips as the assistant worded them. They cite 100 of the 531 tips in the database, by
+  identifier and source link.
 
 ## Cite and reuse
 

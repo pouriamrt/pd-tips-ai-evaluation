@@ -3,7 +3,7 @@
  "inputs_sha256": {
   "scenario file": "0bdf9f775229534d086a9e700dfca35c61ac84b15efd6ae9dab6b36cb030661a",
   "care-tip workbook": "cfc491fbf1ca455c4c75f1a87c601403579526aad260bc42650b74a2aa321bf1",
-  "opener embeddings": "9e1ef3bf3b11982d4ff723a458b9d6f9b34e8df8c0a4ca2f0b687b489bf6b406"
+  "stored opener readings": "9e1ef3bf3b11982d4ff723a458b9d6f9b34e8df8c0a4ca2f0b687b489bf6b406"
  },
  "seed": 7,
  "runs_per_cell": 20,

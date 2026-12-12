@@ -14145,10 +14145,10 @@
    "comorbidity_coverage.csv": "50a77bbf882cb4e97bb3ea476e4ca09960f7633683520e314858291cd265abba",
    "returning_checks.csv": "ec78ba821656d0a0cfe60c68d53495ad0bee003f038ed5774ad4f7649f9c37d8",
    "safety_memory_meta.json": "a679ca5a09198c9e67ad13f49dbf2f3e473681f9a04329181ec80e35be5895d0",
-   "c2_meta.json": "2b24b9c372f42580ddce8e4d8fa0373f4c456e5c5457b2f48f58d864108bd3a4",
+   "c2_meta.json": "cfa886dcd5aa6b5bac056d1a8109eb27da41a936a3e4358f17e20326e5944fc3",
    "release_paths_meta.json": "7e8b20590c9c8f8108b9726e01549d794590be0e92b6b405f2c02c02ad28eb63"
   },
-  "generated_utc": "2026-12-12T20:21:53+00:00",
+  "generated_utc": "2026-12-12T20:26:47+00:00",
   "permutation_iterations": 100000,
   "permutation_seed": 7,
   "wilson_alpha": 0.05,
