@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite this repository. The paper is in preparation."
+title: "PD-TIPS.AI evaluation: simulated chats and analysis code"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-12
+authors:
+  - family-names: Mortezaagha
+    given-names: Pouria
+    affiliation: "University of Ottawa"
+  - name: "PD-TIPS.AI research team"
+repository-code: "https://github.com/pouriamrt/pd-tips-ai-evaluation"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Parkinson disease
+  - conversational agents
+  - large language models
+  - dialogue policy
+  - simulated patients

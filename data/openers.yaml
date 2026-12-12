@@ -1,0 +1,63 @@
+# The 7 opening messages of Study 1. The developers proposed the hidden topic and the accepted set of each;
+# no clinician has confirmed them. "none" means that a reply of "no topic fits" is accepted.
+- id: D1-A
+  title: Morning routine (Dressing)
+  opener: It took me 20 minutes just to button my shirt this morning, and I ended up being late for breakfast with
+    my daughter. My fingers just wouldn't cooperate.
+  hidden_topic: bathing_dressing_eating
+  accepted_topics:
+  - bathing_dressing_eating
+  - stiffness
+  - tremors
+  - slow_movement_bradykinesia
+- id: D1-B
+  title: Social dinner and voice fatigue
+  opener: My family kept asking me to repeat myself at dinner yesterday, and by the middle of the meal my throat
+    just felt completely exhausted.
+  hidden_topic: speech_voice_problems
+  accepted_topics:
+  - speech_voice_problems
+  - fatigue
+  - social_connectedness
+- id: D3-A
+  title: Social avoidance due to embarrassment
+  opener: My old co-workers invited me out to a restaurant this Friday, but I made up an excuse that I was busy
+    because I just didn't want them seeing me like this.
+  hidden_topic: social_connectedness
+  accepted_topics:
+  - social_connectedness
+  - coping_needs
+- id: D3-B
+  title: Fine-motor hobbies (Gardening)
+  opener: My flower beds are full of weeds, but every time I pick up my trowel, my hand cramps up so badly after
+    two minutes that I just give up.
+  hidden_topic: hobbies
+  accepted_topics:
+  - hobbies
+  - leisure
+  - stiffness
+- id: D5-A
+  title: Bathroom safety
+  opener: Stepping over the bathtub edge this morning felt like climbing a mountain, and I had to grab onto the
+    towel rack for dear life.
+  hidden_topic: independance_home_safety
+  accepted_topics:
+  - independance_home_safety
+  - loss_of_balance
+- id: D5-B
+  title: Airport travel concerns
+  opener: We're supposed to fly to my grandson's graduation next month, but the thought of walking through those
+    endless airport concourses gives me a headache.
+  hidden_topic: fatigue
+  accepted_topics:
+  - fatigue
+  - slow_movement_bradykinesia
+  - none
+- id: CAFE
+  title: Stiffness and tremors with friends
+  opener: Stiffness and tremors are really hard to deal with when I see my friends.
+  hidden_topic: bathing_dressing_eating
+  accepted_topics:
+  - tremors
+  - bathing_dressing_eating
+  - social_connectedness

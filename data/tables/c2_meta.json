@@ -1,0 +1,34 @@
+{
+ "current_sha": "09f54c618ad9c9e086b7cb4be9474047ca50bca5",
+ "inputs_sha256": {
+  "scenario file": "0bdf9f775229534d086a9e700dfca35c61ac84b15efd6ae9dab6b36cb030661a",
+  "care-tip workbook": "cfc491fbf1ca455c4c75f1a87c601403579526aad260bc42650b74a2aa321bf1",
+  "opener embeddings": "9e1ef3bf3b11982d4ff723a458b9d6f9b34e8df8c0a4ca2f0b687b489bf6b406"
+ },
+ "seed": 7,
+ "runs_per_cell": 20,
+ "e_sims": [
+  0.0,
+  0.2,
+  0.4
+ ],
+ "n_max": 5,
+ "tau": 0.7,
+ "grid_taus": [
+  0.6,
+  0.7,
+  0.8
+ ],
+ "grid_n_max": [
+  2,
+  3,
+  5
+ ],
+ "grid_e_sim": 0.2,
+ "grid_txt_n5_tau07_line": "tau=0.7 n_max=5: right topic 120/120, acceptable 120/120, not covered 0, unended 0, questions mean 3.17 {2: 40, 3: 40, 4: 20, 5: 20}",
+ "grid_txt_n5_tau07_mean_questions": 3.17,
+ "grid_txt_n5_tau07_questions_dist": "{2: 40, 3: 40, 4: 20, 5: 20}",
+ "belief_W": "anxiety",
+ "belief_V": "bathing_dressing_eating",
+ "mean_questions_over": "ended episodes (project _line divides by total; same when unended=0)"
+}

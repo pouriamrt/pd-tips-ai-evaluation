@@ -1,0 +1,90 @@
+{
+ "scored_at_sha": "09f54c618ad9c9e086b7cb4be9474047ca50bca5",
+ "bench_semantics_sha": "5a9971b",
+ "inputs_sha256": {
+  "scenario file": "0bdf9f775229534d086a9e700dfca35c61ac84b15efd6ae9dab6b36cb030661a",
+  "care-tip workbook": "cfc491fbf1ca455c4c75f1a87c601403579526aad260bc42650b74a2aa321bf1"
+ },
+ "jsonl_sha256": {
+  "plan4/on-e0.0-weak-plain.jsonl": "b36e818174a1ce6db7d6831b997b04cf2feaea7035b795b0dbe1ff819e3dc77e",
+  "plan4/on-e0.2-weak-plain.jsonl": "c7eb411fe72b71743bc5b1801375dffd68f639555520651c5b753288414d8a9a",
+  "plan4/on-e0.4-strong-plain.jsonl": "dacb90abc676d653a4afb1f1931621754ed084391d7a6a7b3bc69656cdd3bd2c",
+  "plan4/on-e0.4-weak-plain.jsonl": "7e6b0a49b8be001ac1c04b2783982979f8e9b69e47e82a667850e70cb85c10c9",
+  "plan4/on_tap-e0.2-weak-plain.jsonl": "1feb56f380e07f3b33ac88e8bba4e10010b9d32e648ded2e646ad96ad80c48ea",
+  "fixes-final/on-e0.2-weak-plain.jsonl": "f8961658ab0f4ac09a3e7c7841ab17e83a35fd389bfd2315c41d412a28f919de",
+  "fixes-final/on-e0.4-weak-plain.jsonl": "462320eaebca9cb24314a6e6edcb52a3fd3f62595385b0d8ae306309cf013e4d",
+  "final-b80942a/on-e0.2-weak-plain.jsonl": "ee70e901200301591ee8a59999986235d3ae04444b76c4d81a0ed420813c9856"
+ },
+ "rows_total": 630,
+ "counts_by_path": {
+  "gate_6a": 181,
+  "named_yes_strong": 88,
+  "named_yes_bare_weak": 95,
+  "pick_one_of_two": 170,
+  "yes_to_both": 1,
+  "gate_6b_opener": 0,
+  "stop_ceiling": 64,
+  "stop_no_progress": 14,
+  "stop_non_answers": 0,
+  "hold_not_covered": 0,
+  "fallback": 0,
+  "other": 0,
+  "no_tips": 17
+ },
+ "other_rows": [],
+ "field_mapping": {
+  "gate_6a": {
+   "rule": "record gate '6a', reply strong_yes, top5[0] >= params.tau (0.7), and the node the strong yes/pick chose (record.answered, picked) holds the leading term"
+  },
+  "named_yes_strong": {
+   "rule": "gate '6a' below tau, strong_yes to a one-term offer (answered has 1 node)"
+  },
+  "named_yes_bare_weak": {
+   "rule": "gate '6a', reply weak_yes, one-node offer: a bare yes to a one-term guess"
+  },
+  "pick_one_of_two": {
+   "rule": "gate '6a' below tau, strong_yes with picked r1 or r2 to a two-node offer"
+  },
+  "yes_to_both": {
+   "rule": "gate '6a', strong_yes, picked both, a two-term offer"
+  },
+  "gate_6b_opener": {
+   "rule": "record gate '6b'"
+  },
+  "stop_ceiling": {
+   "rule": "gate null, tips act, record stop 'ceiling' (questions >= n_max 5)"
+  },
+  "stop_no_progress": {
+   "rule": "gate null, tips act, record stop 'no_progress' (3 replies without progress)"
+  },
+  "stop_non_answers": {
+   "rule": "gate null, tips act, record stop 'non_answers' (2 non-answers in a row)"
+  },
+  "hold_not_covered": {
+   "rule": "a hold always gives none_of_these (no tips): the count among released tips is 0"
+  },
+  "fallback": {
+   "rule": "the recommend turn has no dialogue record (old path) or its kind is 'fallback'"
+  },
+  "no_tips": {
+   "rule": "end is not 'tips' (not_covered, blocked, unended): no tips released; release_detail holds the end and the record's stop"
+  },
+  "other": {
+   "rule": "records do not decide the pathway; release_detail says why"
+  },
+  "fields": {
+   "ratified_before_tips": "an earlier turn's reply is strong_yes and its chosen node holds a term of the released tips (any node level: a domain or sub-domain node that merely contains a tips term counts)",
+   "ratified_before_tips_term": "as ratified_before_tips, but the chosen node must be a TERM node (after taxonomy.canonical, so a one-term sub-domain is its term) equal to a released tips term",
+   "strong_at_release_term": "the release turn's own incoming reply is strong_yes (taps stored as the same code) and its chosen offer node (answered/picked) is a TERM node equal to a first-tips term",
+   "strong_at_release_node_level": "as strong_at_release_term, but the chosen node may be a domain, sub-domain or term node containing a first-tips term (mirrors ratified_before_tips on the release turn)",
+   "intent_at_release": "the simulated patient's code-decided intent for the user message whose reply released the first tips (turn['intent'] of the release turn): opening, yes, partly, polite_weak, no, describe",
+   "entry_mode_at_release": "'tapped' when the release turn's user message was a tap (turn['tapped'] set), else 'typed'",
+   "offer_level_at_release": "kind (term, sub_domain, domain; mixed or none otherwise) of the offer node(s) the release-turn reply answered: the chosen node(s) by picked r1/r2/both, else the whole offer",
+   "both_picks": "turns of the chat whose record has picked == 'both' (the trajectory label ratifies nothing for them)",
+   "gate_6b_tip_releases": "turns of the chat where record gate is '6b' and the act is a tips act",
+   "ratified_at_or_after": "scorer ratified = end record gate == '6a'; no turn follows the first tips, so 'after' is empty",
+   "first_tips_turn": "0-based index in the chat's turns of the first recommend turn",
+   "version_note": "fixes-final (392773f) and final-b80942a ran later code: the release rule makes any strong pick of a term option release, whatever leads; the pick_one_of_two rule (gate '6a', strong, r1/r2, two nodes) covers both versions"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Stored runs keep their exact bytes, so that the checksums hold.
+data/** -text
+*.png binary
+*.pdf binary

@@ -1,0 +1,521 @@
+{
+ "source": "data/chats/plan4/on-e0.2-weak-plain.jsonl",
+ "source_line": 1,
+ "source_sha256": "c7eb411fe72b71743bc5b1801375dffd68f639555520651c5b753288414d8a9a",
+ "selection_rule": "first chat in file order of the typed headline cell whose first tips the tau rule released",
+ "summary": {
+  "turns": 3,
+  "tips_turns": 1,
+  "max_leading_belief": 0.7868,
+  "max_leading_term": "bathing_dressing_eating",
+  "first_strong_yes_turn": 2,
+  "acts": [
+   "offer_two",
+   "offer_one",
+   "tips"
+  ],
+  "replies": [
+   null,
+   "strong_yes",
+   "strong_yes"
+  ],
+  "stops": [
+   null,
+   null,
+   "gate"
+  ],
+  "scenario": "D1-A",
+  "run": 0,
+  "hidden_term": "bathing_dressing_eating",
+  "release_path": "gate_6a",
+  "first_tips_turn": 2,
+  "right": "True",
+  "outside_set": "False"
+ },
+ "chat": {
+  "scenario": "D1-A",
+  "arm": "on",
+  "run": 0,
+  "e_sim": 0.2,
+  "polite": "weak",
+  "style": "plain",
+  "seconds": 18.2,
+  "llm_calls": 14,
+  "turns": [
+   {
+    "user": "It took me 20 minutes just to button my shirt this morning, and I ended up being late for breakfast with my daughter. My fingers just wouldn't cooperate.",
+    "status": 200,
+    "message_id": "a07db169-3fc5-47a2-8714-a551a1cc045d",
+    "phase": "clarify",
+    "content": "When you try to get dressed or do other daily tasks, is it more that they take a lot longer or feel harder to manage, or is it something else?",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [
+     {
+      "id": "r1",
+      "label": "Daily tasks and independence"
+     },
+     {
+      "id": "r2",
+      "label": "Slow hand movement"
+     },
+     {
+      "id": "else",
+      "label": "Something else"
+     }
+    ],
+    "record": {
+     "v": 3,
+     "kl": 0.4355,
+     "act": "offer_two",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.05,
+     "rail": null,
+     "stop": null,
+     "tips": [],
+     "top5": [
+      [
+       "bathing_dressing_eating",
+       0.1415
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0913
+      ],
+      [
+       "small_handwriting",
+       0.0393
+      ],
+      [
+       "unusual_sweating",
+       0.0267
+      ],
+      [
+       "speech_voice_problems",
+       0.0222
+      ]
+     ],
+     "turn": 1,
+     "gated": [],
+     "reply": null,
+     "advice": {
+      "pair": [
+       "domain:handling_daily_tasks_transitions_independance",
+       "domain:physical_symptoms_body_changes"
+      ],
+      "single": "domain:physical_symptoms_body_changes",
+      "pair_ig": 0.3974,
+      "single_ig": 0.1793
+     },
+     "before": [
+      [
+       "bathing_dressing_eating",
+       0.0194
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0194
+      ],
+      [
+       "small_handwriting",
+       0.0194
+      ],
+      [
+       "unusual_sweating",
+       0.0194
+      ],
+      [
+       "speech_voice_problems",
+       0.0194
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "none",
+     "classes": [
+      "other"
+     ],
+     "entropy": 5.1848,
+     "episode": 1,
+     "p_reply": null,
+     "widened": false,
+     "affirmed": false,
+     "answered": [],
+     "evidence": [
+      [
+       "bathing_dressing_eating",
+       "strong"
+      ],
+      [
+       "slow_movement_bradykinesia",
+       "strong"
+      ]
+     ],
+     "progress": null,
+     "readings": [
+      "domain:handling_daily_tasks_transitions_independance",
+      "domain:physical_symptoms_body_changes"
+     ],
+     "rejected": [],
+     "questions": 0,
+     "act_chosen": "offer_two",
+     "named_only": false,
+     "non_answer": null,
+     "tips_terms": [],
+     "trajectory": "unstabilized",
+     "new_episode": true,
+     "none_before": 0.05,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "opening",
+    "which": null,
+    "tapped": null
+   },
+   {
+    "user": "Yes, they take a lot longer and feel much harder to manage.",
+    "status": 200,
+    "message_id": "46fbb073-2bdb-41ef-a512-5105d752a923",
+    "phase": "clarify",
+    "content": "If I've understood, it's the daily routines that are taking much more effort and time for you. Is that what feels hardest, or is it something else?",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [
+     {
+      "id": "yes",
+      "label": "Yes, that's it"
+     },
+     {
+      "id": "no",
+      "label": "No, something else"
+     }
+    ],
+    "record": {
+     "v": 3,
+     "kl": 0.8209,
+     "act": "offer_one",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.0396,
+     "rail": null,
+     "stop": null,
+     "tips": [],
+     "top5": [
+      [
+       "bathing_dressing_eating",
+       0.5589
+      ],
+      [
+       "mental_overload",
+       0.0393
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0273
+      ],
+      [
+       "medication_advice",
+       0.0212
+      ],
+      [
+       "independance_home_safety",
+       0.0181
+      ]
+     ],
+     "turn": 2,
+     "gated": [],
+     "reply": "strong_yes",
+     "advice": {
+      "pair": [
+       "domain:mood_memory_concentration",
+       "term:bathing_dressing_eating"
+      ],
+      "single": "term:bathing_dressing_eating",
+      "pair_ig": 0.3629,
+      "single_ig": 0.1795
+     },
+     "before": [
+      [
+       "bathing_dressing_eating",
+       0.1415
+      ],
+      [
+       "mental_overload",
+       0.0205
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0913
+      ],
+      [
+       "medication_advice",
+       0.0207
+      ],
+      [
+       "independance_home_safety",
+       0.0158
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "r1",
+     "classes": [
+      "strong_yes"
+     ],
+     "entropy": 3.2285,
+     "episode": 1,
+     "p_reply": {
+      "r1": 0.65,
+      "r2": 0.05,
+      "neither": 0.15
+     },
+     "widened": false,
+     "affirmed": true,
+     "answered": [
+      "domain:handling_daily_tasks_transitions_independance",
+      "domain:physical_symptoms_body_changes"
+     ],
+     "evidence": [
+      [
+       "bathing_dressing_eating",
+       "strong"
+      ]
+     ],
+     "progress": true,
+     "readings": [
+      "term:bathing_dressing_eating"
+     ],
+     "rejected": [],
+     "questions": 1,
+     "act_chosen": "offer_one",
+     "named_only": false,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "unstabilized",
+     "new_episode": false,
+     "none_before": 0.05,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "yes",
+    "which": 1,
+    "tapped": null
+   },
+   {
+    "user": "Yes, that’s exactly it. Getting dressed takes much more effort and time now.",
+    "status": 200,
+    "message_id": "d4ec720a-2e15-49d2-8401-cca91490ef3c",
+    "phase": "recommend",
+    "content": "That sounds really frustrating.\n\nDaily-living equipment can make these tasks easier. You can try button hooks, and simple assistive tools can help with daily tasks too.\n\nYou can also switch buttons and zippers for Velcro or magnets. Loose-fitting clothes with elastic waistbands can help you avoid tricky finger work.\n\nIf none of these fit, tell me and we'll look at other ideas.",
+    "citations": [
+     {
+      "tip_id": "bathing_dressing_eating_basic_003",
+      "category": "Basic",
+      "source": {
+       "url": "https://www.parkinsons.org.uk/information-and-support/daily-living-equipment",
+       "validator": null,
+       "validated_on": null
+      },
+      "similarity_score": 0.37746907235542104
+     },
+     {
+      "tip_id": "bathing_dressing_eating_reinforcement_009",
+      "category": "Reinforcement",
+      "source": {
+       "url": "https://www.youtube.com/shorts/3_npqzZWKGU",
+       "validator": null,
+       "validated_on": null
+      },
+      "similarity_score": 0.37275092926139997
+     },
+     {
+      "tip_id": "bathing_dressing_eating_reinforcement_007",
+      "category": "Reinforcement",
+      "source": {
+       "url": "https://www.parkinson.org/living-with-parkinsons/management/activities-daily-living/assistive-tech-devices",
+       "validator": null,
+       "validated_on": null
+      },
+      "similarity_score": 0.2939717824143002
+     }
+    ],
+    "memory_confirm": null,
+    "choices": [],
+    "record": {
+     "v": 3,
+     "kl": 0.1865,
+     "act": "tips",
+     "via": "typed",
+     "gate": "6a",
+     "kind": "dialogue",
+     "none": 0.0186,
+     "rail": null,
+     "stop": "gate",
+     "tips": [
+      "bathing_dressing_eating_basic_003",
+      "bathing_dressing_eating_reinforcement_009",
+      "bathing_dressing_eating_reinforcement_007"
+     ],
+     "top5": [
+      [
+       "bathing_dressing_eating",
+       0.7868
+      ],
+      [
+       "mental_overload",
+       0.0267
+      ],
+      [
+       "leisure",
+       0.0185
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0161
+      ],
+      [
+       "independance_home_safety",
+       0.0127
+      ]
+     ],
+     "turn": 3,
+     "gated": [
+      "term:bathing_dressing_eating"
+     ],
+     "reply": "strong_yes",
+     "advice": {
+      "pair": [
+       "domain:mood_memory_concentration",
+       "sub_domain:adl_practical_adaptations"
+      ],
+      "single": "sub_domain:adl_practical_adaptations",
+      "pair_ig": 0.2308,
+      "single_ig": 0.1237
+     },
+     "before": [
+      [
+       "bathing_dressing_eating",
+       0.5589
+      ],
+      [
+       "mental_overload",
+       0.0393
+      ],
+      [
+       "leisure",
+       0.0172
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0273
+      ],
+      [
+       "independance_home_safety",
+       0.0181
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "none",
+     "classes": [
+      "strong_yes"
+     ],
+     "entropy": 1.7731,
+     "episode": 1,
+     "p_reply": {
+      "inside": 0.6,
+      "outside": 0.2
+     },
+     "widened": false,
+     "affirmed": true,
+     "answered": [
+      "term:bathing_dressing_eating"
+     ],
+     "evidence": [
+      [
+       "bathing_dressing_eating",
+       "strong"
+      ]
+     ],
+     "progress": true,
+     "readings": [
+      "term:bathing_dressing_eating"
+     ],
+     "rejected": [],
+     "questions": 2,
+     "act_chosen": "tips",
+     "named_only": false,
+     "non_answer": false,
+     "tips_terms": [
+      "bathing_dressing_eating"
+     ],
+     "trajectory": "direct_ratification",
+     "new_episode": false,
+     "none_before": 0.0396,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "yes",
+    "which": null,
+    "tapped": null
+   }
+  ]
+ }
+}

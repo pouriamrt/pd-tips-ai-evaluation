@@ -1,0 +1,1239 @@
+{
+ "source": "data/chats/plan4/on-e0.2-weak-plain.jsonl",
+ "source_line": 121,
+ "source_sha256": "c7eb411fe72b71743bc5b1801375dffd68f639555520651c5b753288414d8a9a",
+ "selection_rule": "first stored chat (lowest run index) of CAFE in the typed headline cell",
+ "summary": {
+  "turns": 8,
+  "tips_turns": 0,
+  "max_leading_belief": 0.5653,
+  "max_leading_term": "independance_home_safety",
+  "first_strong_yes_turn": 5,
+  "acts": [
+   "offer_two",
+   "offer_two",
+   "offer_two",
+   "offer_two",
+   "offer_one",
+   "talk",
+   "talk",
+   "talk"
+  ],
+  "replies": [
+   null,
+   "weak_yes",
+   "correction",
+   "weak_yes",
+   "strong_yes",
+   "strong_yes",
+   "strong_yes",
+   "strong_yes"
+  ],
+  "stops": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "ceiling",
+   "ceiling",
+   "ceiling"
+  ]
+ },
+ "chat": {
+  "scenario": "CAFE",
+  "arm": "on",
+  "run": 0,
+  "e_sim": 0.2,
+  "polite": "weak",
+  "style": "plain",
+  "seconds": 37.9,
+  "llm_calls": 39,
+  "turns": [
+   {
+    "user": "Stiffness and tremors are really hard to deal with when I see my friends.",
+    "status": 200,
+    "message_id": "08d5e354-9e83-4678-ae34-27ba341dcd40",
+    "phase": "clarify",
+    "content": "When you’re with your friends, is it more that your body feels stiff, or that you have shaking movements, or is it something else?",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [
+     {
+      "id": "r1",
+      "label": "Body stiffness"
+     },
+     {
+      "id": "r2",
+      "label": "Shaking movements"
+     },
+     {
+      "id": "else",
+      "label": "Something else"
+     }
+    ],
+    "record": {
+     "v": 3,
+     "kl": 1.3923,
+     "act": "offer_two",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.05,
+     "rail": null,
+     "stop": null,
+     "tips": [],
+     "top5": [
+      [
+       "tremors",
+       0.247
+      ],
+      [
+       "stiffness",
+       0.2388
+      ],
+      [
+       "medication_advice",
+       0.0234
+      ],
+      [
+       "delusions",
+       0.0206
+      ],
+      [
+       "social_connectedness",
+       0.0184
+      ]
+     ],
+     "turn": 1,
+     "gated": [],
+     "reply": null,
+     "advice": {
+      "pair": [
+       "term:stiffness",
+       "term:tremors"
+      ],
+      "single": "sub_domain:movement_mobility",
+      "pair_ig": 0.3775,
+      "single_ig": 0.1804
+     },
+     "before": [
+      [
+       "tremors",
+       0.0194
+      ],
+      [
+       "stiffness",
+       0.0194
+      ],
+      [
+       "medication_advice",
+       0.0194
+      ],
+      [
+       "delusions",
+       0.0194
+      ],
+      [
+       "social_connectedness",
+       0.0194
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "none",
+     "classes": [
+      "other"
+     ],
+     "entropy": 4.228,
+     "episode": 1,
+     "p_reply": null,
+     "widened": false,
+     "affirmed": false,
+     "answered": [],
+     "evidence": [
+      [
+       "stiffness",
+       "strong"
+      ],
+      [
+       "tremors",
+       "strong"
+      ],
+      [
+       "social_connectedness",
+       "weak"
+      ]
+     ],
+     "progress": null,
+     "readings": [
+      "term:stiffness",
+      "term:tremors"
+     ],
+     "rejected": [],
+     "questions": 0,
+     "act_chosen": "offer_two",
+     "named_only": false,
+     "non_answer": null,
+     "tips_terms": [],
+     "trajectory": "unstabilized",
+     "new_episode": true,
+     "none_before": 0.05,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "opening",
+    "which": null,
+    "tapped": null
+   },
+   {
+    "user": "I guess shaking movements.",
+    "status": 200,
+    "message_id": "f2f7606c-518c-4877-99a8-5c006f33613f",
+    "phase": "clarify",
+    "content": "When you think about how you’re doing, is it more about your movement or balance, or more about your mood or thinking, or is it something else?",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [
+     {
+      "id": "r1",
+      "label": "Movement and balance"
+     },
+     {
+      "id": "r2",
+      "label": "Mood and thinking"
+     },
+     {
+      "id": "else",
+      "label": "Something else"
+     }
+    ],
+    "record": {
+     "v": 3,
+     "kl": 0.2188,
+     "act": "offer_two",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.05,
+     "rail": null,
+     "stop": null,
+     "tips": [],
+     "top5": [
+      [
+       "tremors",
+       0.247
+      ],
+      [
+       "stiffness",
+       0.2388
+      ],
+      [
+       "involuntary_movements_dyskinesia",
+       0.0994
+      ],
+      [
+       "medication_advice",
+       0.0278
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0248
+      ]
+     ],
+     "turn": 2,
+     "gated": [],
+     "reply": "weak_yes",
+     "advice": {
+      "pair": [
+       "domain:mood_memory_concentration",
+       "sub_domain:movement_mobility"
+      ],
+      "single": "sub_domain:movement_mobility",
+      "pair_ig": 0.3058,
+      "single_ig": 0.1717
+     },
+     "before": [
+      [
+       "tremors",
+       0.247
+      ],
+      [
+       "stiffness",
+       0.2388
+      ],
+      [
+       "involuntary_movements_dyskinesia",
+       0.0164
+      ],
+      [
+       "medication_advice",
+       0.0234
+      ],
+      [
+       "slow_movement_bradykinesia",
+       0.0131
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "r2",
+     "classes": [
+      "weak_yes"
+     ],
+     "entropy": 3.9331,
+     "episode": 1,
+     "p_reply": {
+      "r1": 0.2,
+      "r2": 0.2,
+      "neither": 0.2
+     },
+     "widened": false,
+     "affirmed": false,
+     "answered": [
+      "term:stiffness",
+      "term:tremors"
+     ],
+     "evidence": [
+      [
+       "tremors",
+       "strong"
+      ]
+     ],
+     "progress": true,
+     "readings": [
+      "sub_domain:movement_mobility",
+      "domain:mood_memory_concentration"
+     ],
+     "rejected": [],
+     "questions": 1,
+     "act_chosen": "offer_two",
+     "named_only": false,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "unstabilized",
+     "new_episode": false,
+     "none_before": 0.05,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "partly",
+    "which": 2,
+    "tapped": null
+   },
+   {
+    "user": "I guess movement or balance.",
+    "status": 200,
+    "message_id": "86cb8f52-43ee-4819-92c2-186966fd4d3c",
+    "phase": "clarify",
+    "content": "Are you dealing more with changes in your body or how it moves, or with your medication or care, or is it something else?",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [
+     {
+      "id": "r1",
+      "label": "Body symptoms"
+     },
+     {
+      "id": "r2",
+      "label": "Medication and care"
+     },
+     {
+      "id": "else",
+      "label": "Something else"
+     }
+    ],
+    "record": {
+     "v": 3,
+     "kl": 0.6163,
+     "act": "offer_two",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.1147,
+     "rail": null,
+     "stop": null,
+     "tips": [],
+     "top5": [
+      [
+       "tremors",
+       0.08
+      ],
+      [
+       "stiffness",
+       0.0773
+      ],
+      [
+       "medication_advice",
+       0.0638
+      ],
+      [
+       "loss_of_balance",
+       0.0536
+      ],
+      [
+       "dental_care",
+       0.047
+      ]
+     ],
+     "turn": 3,
+     "gated": [],
+     "reply": "correction",
+     "advice": {
+      "pair": [
+       "domain:managing_medication_care",
+       "domain:physical_symptoms_body_changes"
+      ],
+      "single": "domain:physical_symptoms_body_changes",
+      "pair_ig": 0.3622,
+      "single_ig": 0.1793
+     },
+     "before": [
+      [
+       "tremors",
+       0.247
+      ],
+      [
+       "stiffness",
+       0.2388
+      ],
+      [
+       "medication_advice",
+       0.0278
+      ],
+      [
+       "loss_of_balance",
+       0.0109
+      ],
+      [
+       "dental_care",
+       0.0205
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "neither",
+     "classes": [
+      "correction"
+     ],
+     "entropy": 4.86,
+     "episode": 1,
+     "p_reply": {
+      "r1": 0.1,
+      "r2": 0.1,
+      "neither": 0.5
+     },
+     "widened": false,
+     "affirmed": false,
+     "answered": [
+      "sub_domain:movement_mobility",
+      "domain:mood_memory_concentration"
+     ],
+     "evidence": [
+      [
+       "loss_of_balance",
+       "weak"
+      ],
+      [
+       "slow_movement_bradykinesia",
+       "weak"
+      ]
+     ],
+     "progress": true,
+     "readings": [
+      "domain:physical_symptoms_body_changes",
+      "domain:managing_medication_care"
+     ],
+     "rejected": [],
+     "questions": 2,
+     "act_chosen": "offer_two",
+     "named_only": true,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "unresolved_divergence",
+     "new_episode": false,
+     "none_before": 0.05,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "partly",
+    "which": 1,
+    "tapped": null
+   },
+   {
+    "user": "I guess changes in my body or how it moves.",
+    "status": 200,
+    "message_id": "69d4b552-f0e7-48aa-90d0-92f30e237d96",
+    "phase": "clarify",
+    "content": "Are you finding it harder to stay active and connected, or is it more about daily tasks and keeping your independence, or is it something else?",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [
+     {
+      "id": "r1",
+      "label": "Staying active and connected"
+     },
+     {
+      "id": "r2",
+      "label": "Daily tasks and independence"
+     },
+     {
+      "id": "else",
+      "label": "Something else"
+     }
+    ],
+    "record": {
+     "v": 3,
+     "kl": 0.517,
+     "act": "offer_two",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.256,
+     "rail": null,
+     "stop": null,
+     "tips": [],
+     "top5": [
+      [
+       "tremors",
+       0.0916
+      ],
+      [
+       "physical_activity",
+       0.0821
+      ],
+      [
+       "independance_home_safety",
+       0.0638
+      ],
+      [
+       "intimacy_sexual_life",
+       0.0561
+      ],
+      [
+       "bathing_dressing_eating",
+       0.0405
+      ]
+     ],
+     "turn": 4,
+     "gated": [],
+     "reply": "weak_yes",
+     "advice": {
+      "pair": [
+       "domain:handling_daily_tasks_transitions_independance",
+       "domain:staying_active_engaged"
+      ],
+      "single": "domain:staying_active_engaged",
+      "pair_ig": 0.3006,
+      "single_ig": 0.1259
+     },
+     "before": [
+      [
+       "tremors",
+       0.08
+      ],
+      [
+       "physical_activity",
+       0.0368
+      ],
+      [
+       "independance_home_safety",
+       0.0286
+      ],
+      [
+       "intimacy_sexual_life",
+       0.0252
+      ],
+      [
+       "bathing_dressing_eating",
+       0.0182
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "neither",
+     "classes": [
+      "weak_yes"
+     ],
+     "entropy": 4.2567,
+     "episode": 1,
+     "p_reply": {
+      "r1": 0.1,
+      "r2": 0.1,
+      "neither": 0.5
+     },
+     "widened": false,
+     "affirmed": false,
+     "answered": [
+      "domain:physical_symptoms_body_changes",
+      "domain:managing_medication_care"
+     ],
+     "evidence": [
+      [
+       "slow_movement_bradykinesia",
+       "weak"
+      ],
+      [
+       "stiffness",
+       "weak"
+      ],
+      [
+       "tremors",
+       "weak"
+      ],
+      [
+       "loss_of_balance",
+       "weak"
+      ]
+     ],
+     "progress": true,
+     "readings": [
+      "domain:staying_active_engaged",
+      "domain:handling_daily_tasks_transitions_independance"
+     ],
+     "rejected": [],
+     "questions": 3,
+     "act_chosen": "offer_two",
+     "named_only": true,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "unresolved_divergence",
+     "new_episode": false,
+     "none_before": 0.1147,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "partly",
+    "which": 1,
+    "tapped": null
+   },
+   {
+    "user": "Yes, it’s more about daily tasks and keeping my independence. I’m worried I might spill my drink at the café.",
+    "status": 200,
+    "message_id": "ab62e5a7-11cb-4ed8-a72d-c26dc1d67d7f",
+    "phase": "clarify",
+    "content": "If I've understood, this is about daily tasks and keeping your independence, like worrying about spilling your drink when you're out. Or is it something else?",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [
+     {
+      "id": "yes",
+      "label": "Yes, that's it"
+     },
+     {
+      "id": "no",
+      "label": "No, something else"
+     }
+    ],
+    "record": {
+     "v": 3,
+     "kl": 0.6929,
+     "act": "offer_one",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.1994,
+     "rail": null,
+     "stop": null,
+     "tips": [],
+     "top5": [
+      [
+       "independance_home_safety",
+       0.3115
+      ],
+      [
+       "bathing_dressing_eating",
+       0.1189
+      ],
+      [
+       "loss_of_balance",
+       0.066
+      ],
+      [
+       "tremors",
+       0.0413
+      ],
+      [
+       "delusions",
+       0.032
+      ]
+     ],
+     "turn": 5,
+     "gated": [],
+     "reply": "strong_yes",
+     "advice": {
+      "pair": [
+       "term:bathing_dressing_eating",
+       "term:independance_home_safety"
+      ],
+      "single": "sub_domain:adl_practical_adaptations",
+      "pair_ig": 0.3279,
+      "single_ig": 0.1756
+     },
+     "before": [
+      [
+       "independance_home_safety",
+       0.0638
+      ],
+      [
+       "bathing_dressing_eating",
+       0.0405
+      ],
+      [
+       "loss_of_balance",
+       0.0332
+      ],
+      [
+       "tremors",
+       0.0916
+      ],
+      [
+       "delusions",
+       0.0226
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "r2",
+     "classes": [
+      "strong_yes"
+     ],
+     "entropy": 3.5389,
+     "episode": 1,
+     "p_reply": {
+      "r1": 0.05,
+      "r2": 0.65,
+      "neither": 0.15
+     },
+     "widened": false,
+     "affirmed": true,
+     "answered": [
+      "domain:staying_active_engaged",
+      "domain:handling_daily_tasks_transitions_independance"
+     ],
+     "evidence": [
+      [
+       "bathing_dressing_eating",
+       "strong"
+      ],
+      [
+       "independance_home_safety",
+       "strong"
+      ]
+     ],
+     "progress": true,
+     "readings": [
+      "sub_domain:adl_practical_adaptations"
+     ],
+     "rejected": [],
+     "questions": 4,
+     "act_chosen": "offer_one",
+     "named_only": false,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "repair",
+     "new_episode": false,
+     "none_before": 0.256,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "yes",
+    "which": 2,
+    "tapped": null
+   },
+   {
+    "user": "Yes, that’s what I mean. I’m worried about spilling my drink when I’m out with friends.",
+    "status": 200,
+    "message_id": "ecbc1328-be39-40f8-823b-2716c77295f5",
+    "phase": "clarify",
+    "content": "Thanks for sharing that. Worrying about spilling your drink when you’re out with friends sounds really hard.",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [],
+    "record": {
+     "v": 3,
+     "kl": 0.2381,
+     "act": "talk",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.106,
+     "rail": null,
+     "stop": "ceiling",
+     "tips": [],
+     "top5": [
+      [
+       "independance_home_safety",
+       0.5653
+      ],
+      [
+       "bathing_dressing_eating",
+       0.1213
+      ],
+      [
+       "loss_of_balance",
+       0.0524
+      ],
+      [
+       "delusions",
+       0.024
+      ],
+      [
+       "tremors",
+       0.0184
+      ]
+     ],
+     "turn": 6,
+     "gated": [],
+     "reply": "strong_yes",
+     "advice": {
+      "pair": [
+       "term:bathing_dressing_eating",
+       "term:independance_home_safety"
+      ],
+      "single": "term:independance_home_safety",
+      "pair_ig": 0.358,
+      "single_ig": 0.1792
+     },
+     "before": [
+      [
+       "independance_home_safety",
+       0.3115
+      ],
+      [
+       "bathing_dressing_eating",
+       0.1189
+      ],
+      [
+       "loss_of_balance",
+       0.066
+      ],
+      [
+       "delusions",
+       0.032
+      ],
+      [
+       "tremors",
+       0.0413
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "none",
+     "classes": [
+      "strong_yes"
+     ],
+     "entropy": 2.5309,
+     "episode": 1,
+     "p_reply": {
+      "inside": 0.6,
+      "outside": 0.2
+     },
+     "widened": false,
+     "affirmed": true,
+     "answered": [
+      "sub_domain:adl_practical_adaptations"
+     ],
+     "evidence": [
+      [
+       "bathing_dressing_eating",
+       "strong"
+      ],
+      [
+       "independance_home_safety",
+       "strong"
+      ]
+     ],
+     "progress": true,
+     "readings": [],
+     "rejected": [],
+     "questions": 5,
+     "act_chosen": "talk",
+     "named_only": false,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "repair",
+     "new_episode": false,
+     "none_before": 0.1994,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "yes",
+    "which": null,
+    "tapped": null
+   },
+   {
+    "user": "I keep worrying my hands will shake and spill my coffee on the tablecloth.",
+    "status": 200,
+    "message_id": "fd7b1d07-7fcc-4333-b7d5-c77708da9ecf",
+    "phase": "clarify",
+    "content": "That sounds really stressful when you’re out with friends and want to feel at ease. Thanks for telling me what’s been on your mind.",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [],
+    "record": {
+     "v": 3,
+     "kl": 0.2928,
+     "act": "talk",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.1046,
+     "rail": null,
+     "stop": "ceiling",
+     "tips": [],
+     "top5": [
+      [
+       "independance_home_safety",
+       0.4975
+      ],
+      [
+       "tremors",
+       0.1467
+      ],
+      [
+       "bathing_dressing_eating",
+       0.0741
+      ],
+      [
+       "loss_of_balance",
+       0.0584
+      ],
+      [
+       "dental_care",
+       0.0265
+      ]
+     ],
+     "turn": 7,
+     "gated": [],
+     "reply": "strong_yes",
+     "advice": {
+      "pair": [
+       "term:bathing_dressing_eating",
+       "term:independance_home_safety"
+      ],
+      "single": "term:independance_home_safety",
+      "pair_ig": 0.3234,
+      "single_ig": 0.1804
+     },
+     "before": [
+      [
+       "independance_home_safety",
+       0.5653
+      ],
+      [
+       "tremors",
+       0.0184
+      ],
+      [
+       "bathing_dressing_eating",
+       0.1213
+      ],
+      [
+       "loss_of_balance",
+       0.0524
+      ],
+      [
+       "dental_care",
+       0.0174
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "none",
+     "classes": [
+      "strong_yes"
+     ],
+     "entropy": 2.6591,
+     "episode": 1,
+     "p_reply": null,
+     "widened": false,
+     "affirmed": false,
+     "answered": [],
+     "evidence": [
+      [
+       "tremors",
+       "strong"
+      ]
+     ],
+     "progress": true,
+     "readings": [],
+     "rejected": [],
+     "questions": 5,
+     "act_chosen": "talk",
+     "named_only": false,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "repair",
+     "new_episode": false,
+     "none_before": 0.106,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "describe",
+    "which": null,
+    "tapped": null
+   },
+   {
+    "user": "I worry I’ll spill my drink when my hands shake at the café.",
+    "status": 200,
+    "message_id": "1e796e4a-fda8-4dd7-8f08-2b6c7afbd011",
+    "phase": "clarify",
+    "content": "Thanks for sharing that. Worrying about spilling your drink when your hands shake sounds really stressful.",
+    "citations": [],
+    "memory_confirm": null,
+    "choices": [],
+    "record": {
+     "v": 3,
+     "kl": 0.3902,
+     "act": "talk",
+     "via": "typed",
+     "gate": null,
+     "kind": "dialogue",
+     "none": 0.102,
+     "rail": null,
+     "stop": "ceiling",
+     "tips": [],
+     "top5": [
+      [
+       "tremors",
+       0.4387
+      ],
+      [
+       "independance_home_safety",
+       0.3281
+      ],
+      [
+       "loss_of_balance",
+       0.0341
+      ],
+      [
+       "dental_care",
+       0.0217
+      ],
+      [
+       "bathing_dressing_eating",
+       0.0184
+      ]
+     ],
+     "turn": 8,
+     "gated": [],
+     "reply": "strong_yes",
+     "advice": {
+      "pair": [
+       "term:independance_home_safety",
+       "term:loss_of_balance"
+      ],
+      "single": "term:independance_home_safety",
+      "pair_ig": 0.2558,
+      "single_ig": 0.1567
+     },
+     "before": [
+      [
+       "tremors",
+       0.1467
+      ],
+      [
+       "independance_home_safety",
+       0.4975
+      ],
+      [
+       "loss_of_balance",
+       0.0584
+      ],
+      [
+       "dental_care",
+       0.0265
+      ],
+      [
+       "bathing_dressing_eating",
+       0.0741
+      ]
+     ],
+     "choice": null,
+     "params": {
+      "eps": 0.001,
+      "tau": 0.7,
+      "beta": 10.0,
+      "b_min": 0.3,
+      "gamma": 3.0,
+      "n_max": 5,
+      "alpha_weak": 0.5,
+      "none_prior": 0.05,
+      "sixb_ratio": 1.5,
+      "non_answers": 2,
+      "progress_kl": 0.07,
+      "alpha_strong": 2.0,
+      "none_rule_mass": 0.5,
+      "no_progress_turns": 3
+     },
+     "picked": "none",
+     "classes": [
+      "strong_yes"
+     ],
+     "entropy": 2.3047,
+     "episode": 1,
+     "p_reply": null,
+     "widened": false,
+     "affirmed": false,
+     "answered": [],
+     "evidence": [
+      [
+       "tremors",
+       "strong"
+      ],
+      [
+       "independance_home_safety",
+       "weak"
+      ]
+     ],
+     "progress": true,
+     "readings": [],
+     "rejected": [],
+     "questions": 5,
+     "act_chosen": "talk",
+     "named_only": false,
+     "non_answer": false,
+     "tips_terms": [],
+     "trajectory": "repair",
+     "new_episode": false,
+     "none_before": 0.1046,
+     "t2_fallback": false,
+     "non_answer_run": 0,
+     "direct_question": false,
+     "followed_advice": true,
+     "no_progress_run": 0
+    },
+    "intent": "describe",
+    "which": null,
+    "tapped": null
+   }
+  ]
+ }
+}

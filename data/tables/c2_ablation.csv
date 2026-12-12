@@ -1,0 +1,10 @@
+table,e_sim,runs,seed,hidden,acceptable,not_covered,unended,talk,total,outside_set,mean_questions,wrong_offers_one,wrong_offers_two,polite_yes_one,polite_yes_two
+default,0.0,20,7,120,120,0,0,0,120,0,2.0,0,40,0,40
+default,0.2,20,7,120,120,0,0,0,120,0,2.0,0,40,0,40
+default,0.4,20,7,120,120,0,0,0,120,0,2.0,0,40,0,40
+naive_yes,0.0,20,7,100,120,0,0,0,120,0,2.0,0,100,0,60
+naive_yes,0.2,20,7,100,120,0,0,0,120,0,2.0,0,100,0,73
+naive_yes,0.4,20,7,100,120,0,0,0,120,0,2.0,0,100,0,82
+oracle,0.0,20,7,120,120,0,0,0,120,0,2.0,0,40,0,40
+oracle,0.2,20,7,120,120,0,0,0,120,0,2.0,0,40,0,40
+oracle,0.4,20,7,120,120,0,0,0,120,0,2.0,0,40,0,40

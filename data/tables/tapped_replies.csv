@@ -1,0 +1,5 @@
+source,cell,intent,meant_reply,reply,n
+plan4,on_tap-e0.2-weak-plain,no,correction,correction,20
+plan4,on_tap-e0.2-weak-plain,partly,weak_yes,strong_yes,78
+plan4,on_tap-e0.2-weak-plain,polite_weak,weak_yes,strong_yes,3
+plan4,on_tap-e0.2-weak-plain,yes,strong_yes,strong_yes,148

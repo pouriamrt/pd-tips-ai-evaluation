@@ -1,0 +1,30 @@
+{
+ "exported_at_sha": "09f54c618ad9c9e086b7cb4be9474047ca50bca5",
+ "inputs_sha256": {
+  "tip safety labels": "4fc9db1509523efa3af709f101bdff70bd8cc79e4165541e6d3be69d41cfdd7a",
+  "care-tip workbook": "cfc491fbf1ca455c4c75f1a87c601403579526aad260bc42650b74a2aa321bf1"
+ },
+ "returning_runs": {
+  "20261014T180549Z": {
+   "started_utc": "2026-10-14T18:05:49+00:00",
+   "git_sha": "3d6a49701948cbeb3d221d96c69a759a444012ca",
+   "xlsx_sha256": "d1e3b91f8363cbc2b687283bebb90a9e275ea9ddb5ca1e9696ce19f681624e26",
+   "repeats": 3,
+   "memory_read": "on"
+  },
+  "20261014T180903Z": {
+   "started_utc": "2026-10-14T18:09:03+00:00",
+   "git_sha": "3d6a49701948cbeb3d221d96c69a759a444012ca",
+   "xlsx_sha256": "d1e3b91f8363cbc2b687283bebb90a9e275ea9ddb5ca1e9696ce19f681624e26",
+   "repeats": 3,
+   "memory_read": "off"
+  },
+  "20261112T150845Z": {
+   "started_utc": "2026-11-12T15:08:45+00:00",
+   "git_sha": "b80942a6134b3dac54aa098db647a92ddce5fce8",
+   "xlsx_sha256": "cfc491fbf1ca455c4c75f1a87c601403579526aad260bc42650b74a2aa321bf1",
+   "repeats": 3,
+   "memory_read": "on"
+  }
+ }
+}

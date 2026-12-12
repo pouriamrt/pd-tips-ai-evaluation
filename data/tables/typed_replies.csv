@@ -1,0 +1,10 @@
+cell,intent,reply,n
+on-e0.2-weak-plain,no,correction,48
+on-e0.2-weak-plain,partly,correction,7
+on-e0.2-weak-plain,partly,strong_yes,37
+on-e0.2-weak-plain,partly,weak_yes,158
+on-e0.2-weak-plain,polite_weak,other,1
+on-e0.2-weak-plain,polite_weak,weak_yes,6
+on-e0.2-weak-plain,yes,correction,4
+on-e0.2-weak-plain,yes,strong_yes,156
+on_tap-e0.2-weak-plain,partly,weak_yes,59
